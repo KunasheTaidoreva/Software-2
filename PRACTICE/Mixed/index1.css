@@ -1,0 +1,21 @@
+body{
+    background-color:gray;
+}
+
+#content{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1{
+    color:white;
+}
+
+#button{
+    background-color:aqua;
+    padding:10px;
+    border:none;
+    border-radius:3px;
+}
+

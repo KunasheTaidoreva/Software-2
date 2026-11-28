@@ -1,0 +1,54 @@
+body {
+    background-color: lightgray;
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: darkred;
+}
+
+#form {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#query {
+    padding: 10px;
+    width: 250px;
+}
+
+#results {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+article {
+    background-color: white;
+    padding: 15px;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+article h2 {
+    text-align: center;
+}
+
+article img {
+    display: block;
+    margin: auto;
+    max-width: 100%;
+}
+
+article a {
+    display: block;
+    margin: 10px;
+    text-align: center;
+}
+
+article div {
+    line-height: 1.5;
+}
+
