@@ -44,3 +44,11 @@ Link to the python flask server folder https://users.metropolia.fi/~kunashet/Exe
 Completed Tasks:
 task 2: 10 points
 **Total points 10**
+
+Link to AJAX folder https://users.metropolia.fi/~kunashet/Exercises/AJAX/
+
+Completed task:
+task1: 2p
+task2: 3p
+task3: 7p
+**Total points 12points**
